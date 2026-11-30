@@ -9,7 +9,6 @@ Summative coursework:
 
 Exams:
 	 Assesments at the end of term
-
 # Marks
 Lower marks are easy to achieve but each extra point becomes harder and harder to get. Reminds me of the logarithmic scale. 
 
