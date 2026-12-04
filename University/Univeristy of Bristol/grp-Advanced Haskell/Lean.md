@@ -17,7 +17,7 @@ theorem my_zero_add (n : Nat) : 0 + n = n := by
   | zero => rfl
   | succ n ih => rw [← Nat.add_assoc, ih]
 
-theorem my_succ_add (m n : Nat) : (m + 1) = (m + n) + 1 := by
+theorem my_succ_add (m n : Nat) : (m + 1) + n = (m + n) + 1 := by
   induction n with
   | zero => rfl
   | succ n ih => rw [← Nat.add_assoc, ih, ← Nat.add_assoc]
@@ -26,4 +26,11 @@ theorem my_add_comm (m n : Nat) : m + n = n + m := by
   induction n with
   | zero => rw [Nat.add_zero, my_zero_add]
   | succ n ih => rw [← Nat.add_assoc, ih, my_succ_add]
+```
+
+```Haskell
+data n = 0 | 5 n
+
+add 0 m = m
+add (5n) m = 5(add n m)
 ```
