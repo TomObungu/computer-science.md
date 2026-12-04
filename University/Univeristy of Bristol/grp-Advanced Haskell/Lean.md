@@ -34,3 +34,7 @@ data n = 0 | 5 n
 add 0 m = m
 add (5n) m = 5(add n m)
 ```
+
+```Haskell
+data [a] = [] | a : [a]
+```
