@@ -40,3 +40,4 @@ data [a] = [] | a : [a]
 ```
 
 https://compcert.org/
+https://agda.readthedocs.io/en/latest/getting-started/what-is-agda.html?googsrc=ai-uk
