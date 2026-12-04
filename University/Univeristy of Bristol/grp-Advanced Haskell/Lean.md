@@ -9,7 +9,7 @@ $$
 $$
 This is general proof structure. We will firstly bind two statements, $\lambda n:\mathbb{N}$, $\lambda m.\mathbb{N}$. We the provide a $k$ and a proof $(\dots,P)$. It's a function, then a pair but the types are richer than the statement. 
 
-Consider a proof to prove the associativity of natural numbers
+Consider a proof to prove the associativity of natural numbers written in lean:
 
 ```Lean
 theorem my_zero_add (n : Nat) : 0 + n = n := by
