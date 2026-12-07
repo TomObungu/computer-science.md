@@ -8,4 +8,4 @@ This quantifier can be used with any character, or special metacharacters, for e
 
 ![[Pasted image 20261207161231.png]]
 
-In the example below `{2,}` means at least tw
+In the example below `{2,}` means at least two repetitions. The `{2,}` means the upper bound is unbounded. 
